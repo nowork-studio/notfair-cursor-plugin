@@ -1,0 +1,23 @@
+{
+  "name": "notfair",
+  "version": "1.0.0",
+  "description": "Optimize Google Ads, Meta Ads, X Ads, LinkedIn Ads, Google Search Console, Google Analytics 4, and GoHighLevel from Cursor with live data and approval-gated writes.",
+  "author": {
+    "name": "NotFair"
+  },
+  "homepage": "https://notfair.co",
+  "repository": "https://github.com/nowork-studio/notfair-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "advertising",
+    "analytics",
+    "google-ads",
+    "meta-ads",
+    "x-ads",
+    "linkedin-ads",
+    "seo",
+    "mcp"
+  ],
+  "logo": "assets/notfair-icon.svg",
+  "mcpServers": "mcp.json"
+}

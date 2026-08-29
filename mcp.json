@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "notfair": {
+      "url": "https://notfair.co/api/mcp/notfair"
+    }
+  }
+}
